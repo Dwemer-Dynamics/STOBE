@@ -21,7 +21,7 @@
 
 ## What is Stobe?
 
-Most AI mods give NPCs a chat window. Stobe gives them memory, voices and the power to act. DwemerDistro sets it all up and keeps it updated.
+Stobe brings the ultimate AI roleplay experience to Kenshi. Every NPC can talk, remember and act, so your story plays out the way you choose.
 
 - **Talk to anyone.** Type or speak to any NPC. They reply in character, in speech bubbles and in their own voice.
 - **NPCs act, not just talk.** Conversations turn into actions: they follow you, join your squad, trade, hand over items or cats, move or attack.
