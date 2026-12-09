@@ -23,13 +23,11 @@
 
 Stobe is the most powerful AI roleplay mod for Kenshi. Any NPC can talk with you and remember your interactions. They can follow you, join your squad, trade, or turn on you, depending on how the conversation goes.
 
-- **Talk to anyone.** Type or speak to any NPC. They reply in character, in speech bubbles and in their own voice.
-- **NPCs act, not just talk.** Conversations turn into actions: they follow you, join your squad, trade, hand over items or cats, move or attack.
-- **They remember everything.** Every NPC builds long-term memories, relationships and grudges, which are summarised over time so nothing is lost.
-- **A world that knows itself.** NPCs know the lore, their faction, their town and what is happening around them.
-- **Scenes, not just replies.** Squads talk among themselves, the Director plays out group scenes and an optional narrator sets the tone.
+- **NPCs act, not just talk.** They can hand over items or cats, walk somewhere with you or start a fight, all from the conversation.
+- **They remember you.** Every NPC builds its own memories, relationships and grudges, summarised over time so nothing is lost.
+- **The world reacts.** NPCs know the lore, their faction and their town, and they respond to fights, travel and what is happening around them.
+- **Squads with a life of their own.** Your companions talk among themselves, and the Director plays out group scenes. An optional narrator sets the tone.
 - **Saves that follow you.** Stobe's data switches with your Kenshi save, so each playthrough keeps its own story.
-- **Cloud or fully local.** Use OpenRouter and other cloud services, or run models, voices and speech recognition on your own GPU. Clone voices for your characters.
 
 ## Get started
 
