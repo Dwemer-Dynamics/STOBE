@@ -8,11 +8,11 @@
 <p align="center"><b>AI Framework for Kenshi.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Dwemer-Dynamics/STOBE/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/STOBE?style=for-the-badge&label=Download%20Stobe&color=d98f40" alt="Download Stobe" height="48"></a>
-  <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Launcher/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/DwemerDistro-Launcher?style=for-the-badge&label=Download%20DwemerDistro&color=d98f40" alt="Download DwemerDistro" height="48"></a>
+  <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Launcher/releases/latest"><img src="assets/readme/download-dwemerdistro.png" alt="Download DwemerDistro" width="420"></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/Dwemer-Dynamics/STOBE/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/STOBE?style=for-the-badge&label=Download%20Stobe&color=d98f40" alt="Download Stobe"></a>
   <a href="https://www.nexusmods.com/kenshi/mods/1891?tab=files"><img src="https://img.shields.io/badge/Nexus%20Mods-Stobe-555?style=for-the-badge" alt="Stobe on Nexus Mods"></a>
   <a href="https://dwemerdynamics.com/stobe/installation.html"><img src="https://img.shields.io/badge/Install%20guide-dwemerdynamics.com-555?style=for-the-badge" alt="Install guide"></a>
   <a href="https://discord.gg/NDn9qud2ug"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
