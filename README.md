@@ -21,7 +21,7 @@
 
 ## What is Stobe?
 
-Most AI mods give NPCs a chat window. Stobe gives Kenshi a full AI stack. DwemerDistro installs and runs it on your PC: an AI server, a database for long-term memory, voices, speech recognition and a web dashboard. You set it up once and update it with one click.
+Most AI mods give NPCs a chat window. Stobe gives them memory, voices and the power to act. DwemerDistro sets it all up and keeps it updated.
 
 - **Talk to anyone.** Type or speak to any NPC. They reply in character, in speech bubbles and in their own voice.
 - **NPCs act, not just talk.** Conversations turn into actions: they follow you, join your squad, trade, hand over items or cats, move or attack.
@@ -30,7 +30,6 @@ Most AI mods give NPCs a chat window. Stobe gives Kenshi a full AI stack. Dwemer
 - **Scenes, not just replies.** Squads talk among themselves, the Director plays out group scenes and an optional narrator sets the tone.
 - **Saves that follow you.** Stobe's data switches with your Kenshi save, so each playthrough keeps its own story.
 - **Cloud or fully local.** Use OpenRouter and other cloud services, or run models, voices and speech recognition on your own GPU. Clone voices for your characters.
-- **Make it yours.** Edit NPC biographies, prompts, actions and voices from the dashboard. Modders can extend Stobe with addons.
 
 ## Get started
 
