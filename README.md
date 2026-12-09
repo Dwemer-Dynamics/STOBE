@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/Dwemer-Dynamics/STOBE/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/STOBE?style=for-the-badge&label=Download&color=d98f40" alt="Download the latest release"></a>
+  <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Launcher/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/DwemerDistro-Launcher?style=for-the-badge&label=DwemerDistro&color=d98f40" alt="Download the latest DwemerDistro"></a>
   <a href="https://www.nexusmods.com/kenshi/mods/1891?tab=files"><img src="https://img.shields.io/badge/Nexus%20Mods-Stobe-555?style=for-the-badge" alt="Stobe on Nexus Mods"></a>
   <a href="https://dwemerdynamics.com/stobe/installation.html"><img src="https://img.shields.io/badge/Install%20guide-dwemerdynamics.com-555?style=for-the-badge" alt="Install guide"></a>
   <a href="https://discord.gg/NDn9qud2ug"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
@@ -27,7 +28,7 @@
 
 You need Kenshi on Windows.
 
-1. **Install DwemerDistro.** It runs the Stobe server. Follow the [install guide](https://dwemerdynamics.com/stobe/installation.html) or the [video guide](https://www.youtube.com/watch?v=vfhvblyOvqU).
+1. **Install [DwemerDistro](https://github.com/Dwemer-Dynamics/DwemerDistro-Launcher/releases/latest).** It runs the Stobe server. Follow the [install guide](https://dwemerdynamics.com/stobe/installation.html) or the [video guide](https://www.youtube.com/watch?v=vfhvblyOvqU).
 2. **Set up your AI.** In the dashboard **Quickstart**, paste an [OpenRouter](https://openrouter.ai/) key, pick a voice and click **Save**.
 3. **Install the required mods:** [RE_Kenshi](https://www.nexusmods.com/kenshi/mods/847) and [KenshiLib](https://github.com/KenshiReclaimer/KenshiLib/releases).
 4. **Install Stobe.** Download the [latest release](https://github.com/Dwemer-Dynamics/STOBE/releases/latest) or get it from [Nexus Mods](https://www.nexusmods.com/kenshi/mods/1891?tab=files), then install it with your mod manager.
