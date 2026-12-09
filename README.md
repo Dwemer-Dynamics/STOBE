@@ -1,8 +1,58 @@
-# Stobe
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stobe-title-dark.png">
+    <img src="assets/readme/stobe-title-light.png" alt="STOBE" height="96">
+  </picture>
+</p>
 
-This is the Kenshi DLL mod for Stobe AI Framework.
+<p align="center"><b>AI Framework for Kenshi.</b></p>
 
-## Runtime Flow
+<p align="center">
+  <a href="https://github.com/Dwemer-Dynamics/STOBE/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/STOBE?style=for-the-badge&label=Download&color=d98f40" alt="Download the latest release"></a>
+  <a href="https://www.nexusmods.com/kenshi/mods/1891?tab=files"><img src="https://img.shields.io/badge/Nexus%20Mods-Stobe-555?style=for-the-badge" alt="Stobe on Nexus Mods"></a>
+  <a href="https://dwemerdynamics.com/stobe/installation.html"><img src="https://img.shields.io/badge/Install%20guide-dwemerdynamics.com-555?style=for-the-badge" alt="Install guide"></a>
+  <a href="https://discord.gg/NDn9qud2ug"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.patreon.com/DwemerDynamics"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
+</p>
+
+## What Stobe does
+
+- **Talk to any NPC.** They reply in speech bubbles, with voice if you turn on text-to-speech.
+- **Characters remember you.** Relationships, grudges and past conversations carry forward.
+- **Squads that feel alive.** Your companions chat with each other and react to what happens around them.
+- **A narrator for the wastes.** Optional narration gives scenes a harsher, story-like tone.
+- **Your choice of AI.** Start with OpenRouter for a few dollars, or run models and voices locally.
+
+## Get started
+
+You need Kenshi on Windows.
+
+1. **Install DwemerDistro.** It runs the Stobe server. Follow the [install guide](https://dwemerdynamics.com/stobe/installation.html) or the [video guide](https://www.youtube.com/watch?v=vfhvblyOvqU).
+2. **Set up your AI.** In the dashboard **Quickstart**, paste an [OpenRouter](https://openrouter.ai/) key, pick a voice and click **Save**.
+3. **Install the required mods:** [RE_Kenshi](https://www.nexusmods.com/kenshi/mods/847) and [KenshiLib](https://github.com/KenshiReclaimer/KenshiLib/releases).
+4. **Install Stobe.** Download the [latest release](https://github.com/Dwemer-Dynamics/STOBE/releases/latest) or get it from [Nexus Mods](https://www.nexusmods.com/kenshi/mods/1891?tab=files), then install it with your mod manager.
+5. **Play.** Start DwemerDistro, then launch **RE_Kenshi** (not regular Kenshi). No new game needed.
+
+> [!TIP]
+> To update, click **Update** in DwemerDistro and install the latest Stobe release. You do not need to reinstall DwemerDistro.
+
+## Help
+
+- [FAQ](https://dwemerdynamics.com/stobe/faq.html)
+- [Log files and debugging](https://dwemerdynamics.com/stobe/log-files-and-debugging.html)
+- [Linux setup](https://dwemerdynamics.com/stobe/linux-setup-guide.html) and [remote hosting](https://dwemerdynamics.com/stobe/remote-hosting-guide.html)
+- Still stuck? Ask in [Discord](https://discord.gg/NDn9qud2ug).
+
+<details>
+<summary><b>For developers</b></summary>
+
+This is the Kenshi DLL mod for Stobe AI Framework. It talks to [StobeServer](https://github.com/Dwemer-Dynamics/StobeServer).
+
+### Build and agent guidance
+
+For AI assistants and coding agents, start with [AGENTS.md](AGENTS.md). See the [build guide](mod/docs/Stobe/building.md) for standalone CMake commands and the distinction between public files and the optional monorepo wrapper. The canonical guides ship under [mod/docs/Stobe](mod/docs/Stobe/AGENTS.md).
+
+### Runtime Flow
 
 1. RE_Kenshi loads `Stobe.dll`.
 2. Stobe captures gameplay context and chat events.
@@ -10,7 +60,7 @@ This is the Kenshi DLL mod for Stobe AI Framework.
 4. Stobe receives streamed dialogue/action lines and applies them in-game.
 5. Optional TTS audio is fetched and played while speech bubbles stay in sync.
 
-## Configuration (Update-Safe)
+### Configuration (Update-Safe)
 
 Stobe uses layered INI config under `Kenshi\\mods\\Stobe\\`:
 
@@ -26,16 +76,20 @@ Load and save behavior:
 
 This preserves user settings while still allowing newly added defaults to flow in from updated `Stobe.ini`.
 
-## Dependencies
+### Dependencies
 
 - [RE_Kenshi](https://github.com/BFrizzleFoShizzle/RE_Kenshi)
 - [KenshiLib](https://github.com/BFrizzleFoShizzle/KenshiLib)
 - [nlohmann/json](https://github.com/nlohmann/json)
 
-## Build and agent guidance
-
-For AI assistants and coding agents, start with [AGENTS.md](AGENTS.md). See the [build guide](mod/docs/Stobe/building.md) for standalone CMake commands and the distinction between public files and the optional monorepo wrapper. The canonical guides ship under [mod/docs/Stobe](mod/docs/Stobe/AGENTS.md).
-
-## PR Submissions
+### PR Submissions
 
 Building AI systems is complex, and changes can unintentionally affect other connected systems. Before opening a pull request, follow the repository PR template and make sure the change has been discussed with either `RANGROO` or `tyler.maister` in Discord. When adding new features, prefer making them optional or toggleable where practical.
+
+</details>
+
+## License
+
+See [LICENSE](LICENSE).
+
+<p align="center"><a href="https://dwemerdynamics.com"><sub>A Dwemer Dynamics project</sub></a></p>
