@@ -8,7 +8,7 @@
 <p align="center"><b>AI Framework for Kenshi.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Launcher/releases/latest"><img src="assets/readme/download-dwemerdistro.png" alt="Download DwemerDistro" width="420"></a>
+  <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Launcher/releases/latest"><img src="assets/readme/download-dwemerdistro.png" alt="Download DwemerDistro" width="440"></a>
 </p>
 
 <p align="center">
