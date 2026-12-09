@@ -37,9 +37,6 @@ You need Kenshi on Windows.
 4. **Install Stobe.** Download the [latest release](https://github.com/Dwemer-Dynamics/STOBE/releases/latest) or get it from [Nexus Mods](https://www.nexusmods.com/kenshi/mods/1891?tab=files), then install it with your mod manager.
 5. **Play.** Start DwemerDistro, then launch **RE_Kenshi** (not regular Kenshi). No new game needed.
 
-> [!TIP]
-> To update, click **Update** in DwemerDistro and install the latest Stobe release. You do not need to reinstall DwemerDistro.
-
 ## Help
 
 - [FAQ](https://dwemerdynamics.com/stobe/faq.html)
