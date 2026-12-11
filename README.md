@@ -65,7 +65,7 @@ For AI assistants and coding agents, start with [AGENTS.md](AGENTS.md). See the 
 
 ### Configuration (Update-Safe)
 
-Stobe uses layered INI config under `Kenshi\\mods\\Stobe\\`:
+Stobe uses layered INI config under `Kenshi\mods\Stobe\`:
 
 - `Stobe.ini`: baseline defaults shipped with the mod and safe to overwrite on update.
 - `StobeCustom.ini`: user/runtime overrides persisted across updates.
