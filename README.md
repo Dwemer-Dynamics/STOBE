@@ -21,7 +21,7 @@
 
 ## What is Stobe?
 
-Stobe is the most powerful AI roleplay mod for Kenshi. Any NPC can talk with you and remember your interactions. They can follow you, join your squad, trade, or turn on you, depending on how the conversation goes.
+Stobe is a powerful AI roleplay mod for Kenshi. Any NPC can talk with you and remember your interactions. They can follow you, join your squad, trade, or turn on you, depending on how the conversation goes.
 
 - **NPCs act, not just talk.** They can hand over items or cats, walk somewhere with you or start a fight, all from the conversation.
 - **They remember you.** Every NPC builds its own memories, relationships and grudges, summarised over time so nothing is lost.
