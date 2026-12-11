@@ -9,7 +9,7 @@ Confirm the remote, branch, working tree, and requested base before editing. Pre
 ## Releases
 
 - Every push or merge to `dev` publishes a beta GitHub pre-release. Every push or merge to `stobe` publishes a normal release. That push or merge authorizes its release.
-- Assets are drop-in mod-manager ZIPs with one `STOBE/` top folder and a `.sha256`: `STOBE_X.Y.Z_BETA.zip` for betas, `STOBE.zip` for releases.
+- Assets are drop-in mod-manager ZIPs with one `STOBE/` top folder: `STOBE_X.Y.Z_BETA.zip` for betas, `STOBE.zip` for releases.
 - Release notes list only player-facing changes. Dwemer maintainers follow the `dwemer-plugin-release` skill.
 
 ## Testing budget and shared test resources
