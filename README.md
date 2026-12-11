@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases"><img src="assets/readme/download-dwemerdistro.png" alt="Download DwemerDistro" width="440"></a>
+  <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest"><img src="assets/readme/download-dwemerdistro.png" alt="Download DwemerDistro" width="440"></a>
 </p>
 
 ## What is Stobe?
@@ -33,8 +33,8 @@ Stobe is a powerful AI roleplay mod for Kenshi. Any NPC can talk with you and re
 
 You need Kenshi on Windows.
 
-1. **Install [DwemerDistro](https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases).** It runs the Stobe server. Follow the [install guide](https://dwemerdynamics.com/stobe/installation.html) or the [video guide](https://www.youtube.com/watch?v=vfhvblyOvqU).
-2. **Set up your AI.** In the dashboard **Quickstart**, paste an [OpenRouter](https://openrouter.ai/) key, pick a voice and click **Save**.
+1. **Install [DwemerDistro](https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest).** It runs the Stobe server. Follow the [install guide](https://dwemerdynamics.com/stobe/installation.html) or the [video guide](https://www.youtube.com/watch?v=vfhvblyOvqU).
+2. **Set up your AI.** Click **Start Server** in DwemerDistro. In the dashboard **Quickstart**, paste an [OpenRouter](https://openrouter.ai/) key, pick a voice and click **Save**.
 3. **Install the required mods:** [RE_Kenshi](https://www.nexusmods.com/kenshi/mods/847) and [KenshiLib](https://github.com/KenshiReclaimer/KenshiLib/releases).
 4. **Install Stobe.** Download the [latest release](https://github.com/Dwemer-Dynamics/STOBE/releases/latest) or get it from [Nexus Mods](https://www.nexusmods.com/kenshi/mods/1891?tab=files), then install it with your mod manager.
 5. **Play.** Start DwemerDistro, then launch **RE_Kenshi** (not regular Kenshi). No new game needed.
@@ -82,7 +82,7 @@ This preserves user settings while still allowing newly added defaults to flow i
 ### Dependencies
 
 - [RE_Kenshi](https://github.com/BFrizzleFoShizzle/RE_Kenshi)
-- [KenshiLib](https://github.com/BFrizzleFoShizzle/KenshiLib)
+- [KenshiLib](https://github.com/KenshiReclaimer/KenshiLib)
 - [nlohmann/json](https://github.com/nlohmann/json)
 
 ### PR Submissions
