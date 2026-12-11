@@ -8,8 +8,8 @@
 <p align="center"><b>AI Framework for Kenshi.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Dwemer-Dynamics/STOBE/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/STOBE?style=for-the-badge&label=Download%20Stobe&color=d98f40" alt="Download Stobe"></a>
-  <a href="https://www.nexusmods.com/kenshi/mods/1891?tab=files"><img src="https://img.shields.io/badge/Nexus%20Mods-Stobe-555?style=for-the-badge" alt="Stobe on Nexus Mods"></a>
+  <a href="https://github.com/Dwemer-Dynamics/STOBE/releases/latest"><img src="https://img.shields.io/github/v/release/Dwemer-Dynamics/STOBE?style=for-the-badge&label=Download%20STOBE&color=d98f40" alt="Download STOBE"></a>
+  <a href="https://www.nexusmods.com/kenshi/mods/1891?tab=files"><img src="https://img.shields.io/badge/Nexus%20Mods-STOBE-555?style=for-the-badge" alt="STOBE on Nexus Mods"></a>
   <a href="https://dwemerdynamics.com/stobe/installation.html"><img src="https://img.shields.io/badge/Install%20guide-dwemerdynamics.com-555?style=for-the-badge" alt="Install guide"></a>
   <a href="https://discord.gg/NDn9qud2ug"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://www.patreon.com/DwemerDynamics"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
@@ -19,24 +19,24 @@
   <a href="https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest"><img src="assets/readme/download-dwemerdistro.png" alt="Download DwemerDistro" width="440"></a>
 </p>
 
-## What is Stobe?
+## What is STOBE?
 
-Stobe is a powerful AI roleplay mod for Kenshi. Any NPC can talk with you and remember your interactions. They can follow you, join your squad, trade, or turn on you, depending on how the conversation goes.
+STOBE is a powerful AI roleplay mod for Kenshi. Any NPC can talk with you and remember your interactions. They can follow you, join your squad, trade, or turn on you, depending on how the conversation goes.
 
 - **NPCs act, not just talk.** They can hand over items or cats, walk somewhere with you or start a fight, all from the conversation.
 - **They remember you.** Every NPC builds its own memories, relationships and grudges, summarised over time so nothing is lost.
 - **The world reacts.** NPCs know the lore, their faction and their town, and they respond to fights, travel and what is happening around them.
 - **Squads with a life of their own.** Your companions talk among themselves, and the Director plays out group scenes. An optional narrator sets the tone.
-- **Saves that follow you.** Stobe's data switches with your Kenshi save, so each playthrough keeps its own story.
+- **Saves that follow you.** STOBE's data switches with your Kenshi save, so each playthrough keeps its own story.
 
 ## Get started
 
 You need Kenshi on Windows.
 
-1. **Install [DwemerDistro](https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest).** It runs the Stobe server. Follow the [install guide](https://dwemerdynamics.com/stobe/installation.html) or the [video guide](https://www.youtube.com/watch?v=vfhvblyOvqU).
+1. **Install [DwemerDistro](https://github.com/Dwemer-Dynamics/DwemerDistro-Installer/releases/latest).** It runs the STOBE server. Follow the [install guide](https://dwemerdynamics.com/stobe/installation.html) or the [video guide](https://www.youtube.com/watch?v=vfhvblyOvqU).
 2. **Set up your AI.** Click **Start Server** in DwemerDistro. In the dashboard **Quickstart**, paste an [OpenRouter](https://openrouter.ai/) key, pick a voice and click **Save**.
 3. **Install the required mods:** [RE_Kenshi](https://www.nexusmods.com/kenshi/mods/847) and [KenshiLib](https://github.com/KenshiReclaimer/KenshiLib/releases).
-4. **Install Stobe.** Download the [latest release](https://github.com/Dwemer-Dynamics/STOBE/releases/latest) or get it from [Nexus Mods](https://www.nexusmods.com/kenshi/mods/1891?tab=files), then install it with your mod manager.
+4. **Install STOBE.** Download the [latest release](https://github.com/Dwemer-Dynamics/STOBE/releases/latest) or get it from [Nexus Mods](https://www.nexusmods.com/kenshi/mods/1891?tab=files), then install it with your mod manager.
 5. **Play.** Start DwemerDistro, then launch **RE_Kenshi** (not regular Kenshi). No new game needed.
 
 ## Help
